@@ -145,7 +145,7 @@ var MODS = { 1: "Module 1: Systems 5 RPM (Weeks 1-5)", 2: "Module 2: Systems 5 E
 var DISC = ["Theriogenology", "Surgery", "Anesthesia and analgesia", "Neonatology", "Infectious disease", "Herd health and public health", "Behavior", "Endocrinology", "Gastroenterology", "Hepatology", "Nephrology and urology", "Imaging", "Clinical pathology", "Toxicology", "Pharmacology", "Oncology"];
 var SPEC = ["Dog", "Cat", "Horse", "Cattle", "Small ruminant", "Pig", "Camelid", "Bird", "Multiple"];
 var TOTAL_SECONDS = CFG.minutes * 60;
-var REVIEW_TIP = "Review this week's Socratic questions and Hard Practice Sets.";
+var REVIEW_TIP = "Answer this week's Socratic Study Questions out loud, then reread the lectures you missed.";
 
 function modOfWeek(w) { return w <= 5 ? 1 : (w <= 7 ? 2 : (w <= 12 ? 3 : 4)); }
 function weekLabel(w) { return "Week " + w + " " + COURSE[modOfWeek(w)]; }
